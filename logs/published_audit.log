@@ -1,0 +1,6 @@
+AP {'VMR-CRS': np.float64(1.125), 'SEHFS': np.float64(2.25), 'DHLI': np.float64(6.5625), 'GRAFS': np.float64(4.4375), 'MSFS': np.float64(6.875), 'MIFS': np.float64(7.125), 'SPLDG': np.float64(6.3125), 'SRFS': np.float64(4.1875), 'MSSL': np.float64(6.125)} 39.77334732423926
+Cov {'VMR-CRS': np.float64(1.0), 'SEHFS': np.float64(2.1875), 'DHLI': np.float64(6.625), 'GRAFS': np.float64(5.0), 'MSFS': np.float64(7.125), 'MIFS': np.float64(6.9375), 'SPLDG': np.float64(5.6875), 'SRFS': np.float64(4.375), 'MSSL': np.float64(6.0625)} 39.389759665621725
+HL {'VMR-CRS': np.float64(1.625), 'SEHFS': np.float64(1.5), 'DHLI': np.float64(6.75), 'GRAFS': np.float64(6.0), 'MSFS': np.float64(8.5), 'MIFS': np.float64(5.875), 'SPLDG': np.float64(5.125), 'SRFS': np.float64(3.6875), 'MSSL': np.float64(5.9375)} 49.91676040494941
+RL {'VMR-CRS': np.float64(1.0), 'SEHFS': np.float64(2.1875), 'DHLI': np.float64(6.3125), 'GRAFS': np.float64(4.875), 'MSFS': np.float64(7.3125), 'MIFS': np.float64(6.9375), 'SPLDG': np.float64(6.125), 'SRFS': np.float64(4.3125), 'MSSL': np.float64(5.9375)} 40.025104602510474
+Nominal favorable cells 26
+Reference values, including baseline ordering, verified against published table extraction

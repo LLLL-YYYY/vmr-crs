@@ -1,0 +1,19 @@
+Matched tests 40 Holm p<.05 5
+EMOTIONS VMR 0.78846 0.3022 0.20759 0.17194
+EMOTIONS Flat Relief 0.78432 0.30436 0.20956 0.17385
+EMOTIONS No gate 0.78846 0.3022 0.20759 0.17194
+EMOTIONS Marginal 0.78337 0.30913 0.21396 0.1777
+EMOTIONS Ridge rank 0.79416 0.30186 0.19936 0.16828
+EMOTIONS Singleton projection 0.78763 0.30581 0.20699 0.17226
+EMOTIONS All features 0.80175 0.29601 0.19232 0.16177
+YEAST VMR 0.74047 0.46709 0.20846 0.18562
+YEAST Flat Relief 0.75426 0.45746 0.20348 0.17537
+YEAST No gate 0.74047 0.46709 0.20846 0.18562
+YEAST Marginal 0.74885 0.461 0.20189 0.17865
+YEAST Ridge rank 0.75233 0.46085 0.20105 0.17836
+YEAST Singleton projection 0.75816 0.45709 0.19874 0.17424
+YEAST All features 0.76317 0.44905 0.19503 0.1681
+{'dataset': 'EMOTIONS', 'view': '0', 'dimension': '8', 'variance': np.float64(437.7503272513929), 'covariance_share': np.float64(0.08316775488307776), 'flip': np.float64(0.06482685058800751)}
+{'dataset': 'EMOTIONS', 'view': '1', 'dimension': '64', 'variance': np.float64(8536.497243541362), 'covariance_share': np.float64(0.9168322451169222), 'flip': np.float64(0.38960857202466614)}
+{'dataset': 'YEAST', 'view': '0', 'dimension': '79', 'variance': np.float64(2779.372127423009), 'covariance_share': np.float64(0.8398843160251264), 'flip': np.float64(0.40923911960044457)}
+{'dataset': 'YEAST', 'view': '1', 'dimension': '24', 'variance': np.float64(822.8503965011514), 'covariance_share': np.float64(0.16011568397487363), 'flip': np.float64(0.17896710749552613)}

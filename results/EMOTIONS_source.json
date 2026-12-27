@@ -1,0 +1,23 @@
+{
+  "sha256": "6f2f790047073d1293ac0872c0d55f2dc98b6177802fc96c6b66b309dfee1e4b",
+  "shape": [
+    593,
+    72
+  ],
+  "labels": [
+    "amazed-suprised",
+    "happy-pleased",
+    "relaxing-calm",
+    "quiet-still",
+    "sad-lonely",
+    "angry-aggresive"
+  ],
+  "counts": [
+    173,
+    166,
+    264,
+    148,
+    168,
+    189
+  ]
+}

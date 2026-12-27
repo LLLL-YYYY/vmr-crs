@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/*.arff
+data/*.mat
+data/*.npz
+data/BSHG.py
+results/EMOTIONS_confirm_selections.json
+results/YEAST_confirm_selections.json
+results/corel_external_selections.json

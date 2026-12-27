@@ -1,0 +1,686 @@
+{
+  "AP": {
+    "friedman_tie_corrected": 39.77334732423926,
+    "rows": [
+      {
+        "dataset": "EMOTIONS",
+        "local_mean": 0.7849737131198996,
+        "published_mean": 0.686,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          8.5,
+          7.0,
+          8.5,
+          5.0,
+          4.0,
+          3.0,
+          6.0
+        ]
+      },
+      {
+        "dataset": "YEAST",
+        "local_mean": 0.7360514550055077,
+        "published_mean": 0.67,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          3.0,
+          6.0,
+          4.0,
+          9.0,
+          6.0,
+          6.0,
+          2.0,
+          8.0
+        ]
+      },
+      {
+        "dataset": "VOC07",
+        "local_mean": 0.6457239490524148,
+        "published_mean": 0.592,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          4.0,
+          6.0,
+          5.0,
+          3.0,
+          9.0,
+          7.0,
+          2.0,
+          8.0
+        ]
+      },
+      {
+        "dataset": "MIRFlickr",
+        "local_mean": 0.7065346075884424,
+        "published_mean": 0.692,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          8.0,
+          7.0,
+          4.5,
+          9.0,
+          4.5,
+          3.0,
+          6.0
+        ]
+      },
+      {
+        "dataset": "SCENE",
+        "local_mean": 0.8032337385434548,
+        "published_mean": 0.804,
+        "favorable_nominal": false,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          2.0,
+          1.0,
+          8.0,
+          3.5,
+          9.0,
+          6.0,
+          7.0,
+          3.5,
+          5.0
+        ]
+      },
+      {
+        "dataset": "OBJECT",
+        "local_mean": 0.6226935939388666,
+        "published_mean": 0.454,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          8.0,
+          3.0,
+          9.0,
+          4.0,
+          7.0,
+          5.0,
+          6.0
+        ]
+      },
+      {
+        "dataset": "Corel5K",
+        "local_mean": 0.31237578955292256,
+        "published_mean": 0.21,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          4.0,
+          3.0,
+          6.0,
+          9.0,
+          8.0,
+          7.0,
+          5.0
+        ]
+      },
+      {
+        "dataset": "IAPRTC12",
+        "local_mean": 0.25412299543887584,
+        "published_mean": 0.215,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          4.0,
+          3.0,
+          6.0,
+          9.0,
+          7.0,
+          8.0,
+          5.0
+        ]
+      }
+    ],
+    "eight_dataset_average_rank": {
+      "VMR-CRS": 1.125,
+      "SEHFS": 2.25,
+      "DHLI": 6.5625,
+      "GRAFS": 4.4375,
+      "MSFS": 6.875,
+      "MIFS": 7.125,
+      "SPLDG": 6.3125,
+      "SRFS": 4.1875,
+      "MSSL": 6.125
+    },
+    "six_dataset_average_rank": {
+      "VMR-CRS": 1.1666666666666667,
+      "SEHFS": 2.1666666666666665,
+      "DHLI": 7.083333333333333,
+      "GRAFS": 4.75,
+      "MSFS": 6.666666666666667,
+      "MIFS": 7.0,
+      "SPLDG": 6.25,
+      "SRFS": 3.9166666666666665,
+      "MSSL": 6.0
+    }
+  },
+  "Cov": {
+    "friedman_tie_corrected": 39.389759665621725,
+    "rows": [
+      {
+        "dataset": "EMOTIONS",
+        "local_mean": 0.3015819209039548,
+        "published_mean": 0.663,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          9.0,
+          7.0,
+          8.0,
+          6.0,
+          4.0,
+          3.0,
+          5.0
+        ]
+      },
+      {
+        "dataset": "YEAST",
+        "local_mean": 0.4669178991510187,
+        "published_mean": 0.679,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          3.5,
+          8.0,
+          5.0,
+          9.0,
+          3.5,
+          6.0,
+          2.0,
+          7.0
+        ]
+      },
+      {
+        "dataset": "VOC07",
+        "local_mean": 0.3380285759437138,
+        "published_mean": 0.441,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          6.0,
+          7.0,
+          4.5,
+          9.0,
+          4.5,
+          3.0,
+          8.0
+        ]
+      },
+      {
+        "dataset": "MIRFlickr",
+        "local_mean": 0.49924139851544574,
+        "published_mean": 0.582,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          8.0,
+          7.0,
+          5.5,
+          9.0,
+          3.0,
+          4.0,
+          5.5
+        ]
+      },
+      {
+        "dataset": "SCENE",
+        "local_mean": 0.3551721763085399,
+        "published_mean": 0.43,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          7.0,
+          4.0,
+          9.0,
+          6.0,
+          8.0,
+          3.0,
+          5.0
+        ]
+      },
+      {
+        "dataset": "OBJECT",
+        "local_mean": 0.211871942316486,
+        "published_mean": 0.311,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          8.0,
+          3.0,
+          9.0,
+          4.0,
+          6.0,
+          5.0,
+          7.0
+        ]
+      },
+      {
+        "dataset": "Corel5K",
+        "local_mean": 0.3203140710274426,
+        "published_mean": 0.491,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          4.0,
+          3.0,
+          5.0,
+          9.0,
+          8.0,
+          7.0,
+          6.0
+        ]
+      },
+      {
+        "dataset": "IAPRTC12",
+        "local_mean": 0.40024080601064665,
+        "published_mean": 0.409,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          7.0,
+          9.0,
+          6.0,
+          8.0,
+          5.0
+        ]
+      }
+    ],
+    "eight_dataset_average_rank": {
+      "VMR-CRS": 1.0,
+      "SEHFS": 2.1875,
+      "DHLI": 6.625,
+      "GRAFS": 5.0,
+      "MSFS": 7.125,
+      "MIFS": 6.9375,
+      "SPLDG": 5.6875,
+      "SRFS": 4.375,
+      "MSSL": 6.0625
+    },
+    "six_dataset_average_rank": {
+      "VMR-CRS": 1.0,
+      "SEHFS": 2.0,
+      "DHLI": 7.0,
+      "GRAFS": 5.166666666666667,
+      "MSFS": 6.833333333333333,
+      "MIFS": 7.166666666666667,
+      "SPLDG": 5.583333333333333,
+      "SRFS": 4.166666666666667,
+      "MSSL": 6.083333333333333
+    }
+  },
+  "HL": {
+    "friedman_tie_corrected": 49.91676040494941,
+    "rows": [
+      {
+        "dataset": "EMOTIONS",
+        "local_mean": 0.2189265536723164,
+        "published_mean": 0.243,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          7.5,
+          7.5,
+          9.0,
+          6.0,
+          4.0,
+          3.0,
+          5.0
+        ]
+      },
+      {
+        "dataset": "YEAST",
+        "local_mean": 0.21842786598539146,
+        "published_mean": 0.223,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.5,
+          5.0,
+          7.0,
+          9.0,
+          4.0,
+          7.0,
+          2.5,
+          7.0
+        ]
+      },
+      {
+        "dataset": "VOC07",
+        "local_mean": 0.08213072515150266,
+        "published_mean": 0.079,
+        "favorable_nominal": false,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          2.0,
+          1.0,
+          6.0,
+          6.0,
+          9.0,
+          6.0,
+          3.5,
+          3.5,
+          8.0
+        ]
+      },
+      {
+        "dataset": "MIRFlickr",
+        "local_mean": 0.16931184922715473,
+        "published_mean": 0.167,
+        "favorable_nominal": false,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          2.0,
+          1.0,
+          9.0,
+          7.0,
+          5.0,
+          8.0,
+          4.0,
+          3.0,
+          6.0
+        ]
+      },
+      {
+        "dataset": "SCENE",
+        "local_mean": 0.09570936639118457,
+        "published_mean": 0.092,
+        "favorable_nominal": false,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          2.0,
+          1.0,
+          8.0,
+          4.0,
+          9.0,
+          7.0,
+          6.0,
+          3.0,
+          5.0
+        ]
+      },
+      {
+        "dataset": "OBJECT",
+        "local_mean": 0.05501011650756267,
+        "published_mean": 0.052,
+        "favorable_nominal": false,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          2.0,
+          1.0,
+          7.0,
+          5.0,
+          9.0,
+          8.0,
+          5.0,
+          3.0,
+          5.0
+        ]
+      },
+      {
+        "dataset": "Corel5K",
+        "local_mean": 0.012920289810390012,
+        "published_mean": 0.013,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": false,
+        "rank": [
+          1.0,
+          2.5,
+          6.0,
+          6.0,
+          9.0,
+          2.5,
+          6.0,
+          6.0,
+          6.0
+        ]
+      },
+      {
+        "dataset": "IAPRTC12",
+        "local_mean": 0.01733197115881247,
+        "published_mean": 0.017,
+        "favorable_nominal": false,
+        "direction_robust_to_rounding": false,
+        "rank": [
+          2.0,
+          1.0,
+          5.5,
+          5.5,
+          9.0,
+          5.5,
+          5.5,
+          5.5,
+          5.5
+        ]
+      }
+    ],
+    "eight_dataset_average_rank": {
+      "VMR-CRS": 1.625,
+      "SEHFS": 1.5,
+      "DHLI": 6.75,
+      "GRAFS": 6.0,
+      "MSFS": 8.5,
+      "MIFS": 5.875,
+      "SPLDG": 5.125,
+      "SRFS": 3.6875,
+      "MSSL": 5.9375
+    },
+    "six_dataset_average_rank": {
+      "VMR-CRS": 1.6666666666666667,
+      "SEHFS": 1.4166666666666667,
+      "DHLI": 7.25,
+      "GRAFS": 5.916666666666667,
+      "MSFS": 8.333333333333334,
+      "MIFS": 6.25,
+      "SPLDG": 4.75,
+      "SRFS": 3.5833333333333335,
+      "MSSL": 5.833333333333333
+    }
+  },
+  "RL": {
+    "friedman_tie_corrected": 40.025104602510474,
+    "rows": [
+      {
+        "dataset": "EMOTIONS",
+        "local_mean": 0.17353060263653486,
+        "published_mean": 0.272,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          8.0,
+          7.0,
+          9.0,
+          5.0,
+          4.0,
+          3.0,
+          6.0
+        ]
+      },
+      {
+        "dataset": "YEAST",
+        "local_mean": 0.18750823074446052,
+        "published_mean": 0.249,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          3.0,
+          6.0,
+          4.5,
+          9.0,
+          4.5,
+          7.0,
+          2.0,
+          8.0
+        ]
+      },
+      {
+        "dataset": "VOC07",
+        "local_mean": 0.17002893330908833,
+        "published_mean": 0.194,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.5,
+          6.5,
+          6.5,
+          4.0,
+          9.0,
+          5.0,
+          2.5,
+          8.0
+        ]
+      },
+      {
+        "dataset": "MIRFlickr",
+        "local_mean": 0.12968305829708016,
+        "published_mean": 0.149,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          8.0,
+          7.0,
+          5.5,
+          9.0,
+          4.0,
+          3.0,
+          5.5
+        ]
+      },
+      {
+        "dataset": "SCENE",
+        "local_mean": 0.07477271273379339,
+        "published_mean": 0.085,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          7.0,
+          4.0,
+          9.0,
+          6.0,
+          8.0,
+          3.0,
+          5.0
+        ]
+      },
+      {
+        "dataset": "OBJECT",
+        "local_mean": 0.12656782050113344,
+        "published_mean": 0.173,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          8.0,
+          3.0,
+          9.0,
+          4.0,
+          7.0,
+          6.0,
+          5.0
+        ]
+      },
+      {
+        "dataset": "Corel5K",
+        "local_mean": 0.1430788982904109,
+        "published_mean": 0.234,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          4.0,
+          3.0,
+          6.0,
+          9.0,
+          8.0,
+          7.0,
+          5.0
+        ]
+      },
+      {
+        "dataset": "IAPRTC12",
+        "local_mean": 0.15423881064370057,
+        "published_mean": 0.167,
+        "favorable_nominal": true,
+        "direction_robust_to_rounding": true,
+        "rank": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          7.0,
+          9.0,
+          6.0,
+          8.0,
+          5.0
+        ]
+      }
+    ],
+    "eight_dataset_average_rank": {
+      "VMR-CRS": 1.0,
+      "SEHFS": 2.1875,
+      "DHLI": 6.3125,
+      "GRAFS": 4.875,
+      "MSFS": 7.3125,
+      "MIFS": 6.9375,
+      "SPLDG": 6.125,
+      "SRFS": 4.3125,
+      "MSSL": 5.9375
+    },
+    "six_dataset_average_rank": {
+      "VMR-CRS": 1.0,
+      "SEHFS": 2.0833333333333335,
+      "DHLI": 6.916666666666667,
+      "GRAFS": 5.083333333333333,
+      "MSFS": 7.083333333333333,
+      "MIFS": 7.0,
+      "SPLDG": 6.0,
+      "SRFS": 4.083333333333333,
+      "MSSL": 5.75
+    }
+  }
+}

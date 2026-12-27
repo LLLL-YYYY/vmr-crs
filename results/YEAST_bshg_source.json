@@ -1,0 +1,7 @@
+{
+  "source_sha256": "be425375d975b3f1ba5cf31d50edf24fef0dbf63ecdfff35f5b576269dca8fbc",
+  "source_commit": "c20176956c846e4c731537a9c910cf837d825309",
+  "input_sha256": "29d571befe0326b584fb41c3c7717100371757fe9dcf36fa2d980c30145548cc",
+  "defaults": "unchanged; training-only minmax; ML-kNN standardized",
+  "dataset": "YEAST"
+}

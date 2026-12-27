@@ -1,0 +1,13 @@
+{
+  "cv_seeds": [0, 1, 2, 3, 4],
+  "folds_per_seed": 10,
+  "relief_query_seed": 0,
+  "budget": "ceil(0.20*d)",
+  "ridge_penalty": "0.1*n",
+  "geometry_triples_per_fold": 2500,
+  "geometry_seed": "10000 + 10*cv_seed + fold_zero_based",
+  "matched_methods": ["VMR","Flat Relief","No gate","Marginal","Ridge rank","Singleton projection"],
+  "reference_only": ["All features"],
+  "holm_family": "2 datasets x 5 controls x 4 metrics",
+  "corrected_resampling_variance_factor": "1/50+1/9"
+}

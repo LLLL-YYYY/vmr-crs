@@ -1,0 +1,22 @@
+{
+  "folds": 10,
+  "seed": 0,
+  "budget_fraction": 0.20,
+  "relief_neighbors": 10,
+  "relief_queries": 400,
+  "pearson_threshold": 0.95,
+  "mlknn_neighbors": 10,
+  "mlknn_smoothing": 1,
+  "partners_per_feature": 4,
+  "conditional_eigenvalue_floor": 0.000001,
+  "datasets": {
+    "EMOTIONS": {"dimensions": [8, 64], "labels": 6, "arff_view_order": [1, 0]},
+    "YEAST": {"dimensions": [79, 24], "labels": 14, "arff_labels_first": true},
+    "VOC07": {"dimensions": [100, 512, 100], "labels": 20},
+    "MIRFlickr": {"dimensions": [100, 512, 100], "labels": 38},
+    "SCENE": {"dimensions": [64, 225, 144, 73, 128], "labels": 33},
+    "OBJECT": {"dimensions": [64, 225, 144, 73, 128], "labels": 31},
+    "Corel5K": {"dimensions": [100, 300, 512, 100, 300], "labels": 260},
+    "IAPRTC12": {"dimensions": [100, 300, 512, 100, 300], "labels": 291}
+  }
+}

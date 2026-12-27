@@ -1,0 +1,20 @@
+[
+  {
+    "path": "results/EMOTIONS_confirm_selections.json",
+    "archive": "results/EMOTIONS_confirm_selections.json.gz",
+    "sha256": "177d127c5acec6e6ca13111451a443db58ff783b3eb76a47de31cb7cbb55b2c0",
+    "size": 157809
+  },
+  {
+    "path": "results/YEAST_confirm_selections.json",
+    "archive": "results/YEAST_confirm_selections.json.gz",
+    "sha256": "5fc75880321a4bf5416a4187800fa9d03109ba59a8282467e4683359487102ff",
+    "size": 540824
+  },
+  {
+    "path": "results/corel_external_selections.json",
+    "archive": "results/corel_external_selections.json.gz",
+    "sha256": "d7c01457e95b65fe5de98e78a206f01c009ff2b44e6f9d1a580c2f65da2e4e85",
+    "size": 277458
+  }
+]

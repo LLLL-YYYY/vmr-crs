@@ -1,0 +1,444 @@
+[
+  {
+    "variant": "A2_nored",
+    "dataset": "EMOTIONS",
+    "summary": {
+      "AP": {
+        "mean": 0.7849737131198996,
+        "std": 0.03219782649280973
+      },
+      "Cov": {
+        "mean": 0.3015819209039548,
+        "std": 0.0365593577602053
+      },
+      "HL": {
+        "mean": 0.2189265536723164,
+        "std": 0.032689128556710495
+      },
+      "RL": {
+        "mean": 0.17353060263653486,
+        "std": 0.033744473004798825
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation_early_nored.out"
+    ]
+  },
+  {
+    "variant": "A2_nored",
+    "dataset": "YEAST",
+    "summary": {
+      "AP": {
+        "mean": 0.7360514550055077,
+        "std": 0.01862336337920827
+      },
+      "Cov": {
+        "mean": 0.4669178991510187,
+        "std": 0.018543042331148073
+      },
+      "HL": {
+        "mean": 0.21842786598539146,
+        "std": 0.01147996638422742
+      },
+      "RL": {
+        "mean": 0.18750823074446052,
+        "std": 0.013646728856803694
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation_early_nored.out"
+    ]
+  },
+  {
+    "variant": "A1_flat",
+    "dataset": "EMOTIONS",
+    "summary": {
+      "AP": {
+        "mean": 0.7693940677966101,
+        "std": 0.041991058502610104
+      },
+      "Cov": {
+        "mean": 0.3139595103578155,
+        "std": 0.03898321037406717
+      },
+      "HL": {
+        "mean": 0.23322975517890776,
+        "std": 0.02767342552013242
+      },
+      "RL": {
+        "mean": 0.18482250470809794,
+        "std": 0.03840801802804109
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "ablation_A1_flat_complete_1511.json",
+      "nohup_ablation.out",
+      "nohup_ablation_A1_flat_complete_1511.out",
+      "nohup_ablation_early.out",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A1_flat",
+    "dataset": "YEAST",
+    "summary": {
+      "AP": {
+        "mean": 0.746480827536362,
+        "std": 0.013486431979411483
+      },
+      "Cov": {
+        "mean": 0.4564025092221999,
+        "std": 0.018118109524079322
+      },
+      "HL": {
+        "mean": 0.21393764666114726,
+        "std": 0.008300315668171259
+      },
+      "RL": {
+        "mean": 0.17662382500063517,
+        "std": 0.010331579541244895
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "ablation_A1_flat_complete_1511.json",
+      "nohup_ablation.out",
+      "nohup_ablation_A1_flat_complete_1511.out",
+      "nohup_ablation_early.out",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A1_flat",
+    "dataset": "VOC07",
+    "summary": {
+      "AP": {
+        "mean": 0.6418381863015165,
+        "std": 0.011861533676324584
+      },
+      "Cov": {
+        "mean": 0.3425487831691196,
+        "std": 0.008515858079420176
+      },
+      "HL": {
+        "mean": 0.0817122892360968,
+        "std": 0.002935102101268284
+      },
+      "RL": {
+        "mean": 0.173466144886965,
+        "std": 0.005797702780551821
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation.out",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A1_flat",
+    "dataset": "MIRFlickr",
+    "summary": {
+      "AP": {
+        "mean": 0.6916717394562009,
+        "std": 0.00650859623326712
+      },
+      "Cov": {
+        "mean": 0.5181780600927606,
+        "std": 0.008549558831276565
+      },
+      "HL": {
+        "mean": 0.1845212648479436,
+        "std": 0.002614234242328318
+      },
+      "RL": {
+        "mean": 0.1434359174948876,
+        "std": 0.0039004069911075957
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation.out",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A1_flat",
+    "dataset": "SCENE",
+    "summary": {
+      "AP": {
+        "mean": 0.8019222578904495,
+        "std": 0.006989953370854649
+      },
+      "Cov": {
+        "mean": 0.35462121212121206,
+        "std": 0.008409630186415327
+      },
+      "HL": {
+        "mean": 0.09776170798898073,
+        "std": 0.0012435956259331728
+      },
+      "RL": {
+        "mean": 0.07450519413008483,
+        "std": 0.003310442143745063
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "ablation_A1_flat_complete_1511.json",
+      "nohup_ablation.out",
+      "nohup_ablation_A1_flat_complete_1511.out",
+      "nohup_ablation_early.out",
+      "run_ablation.log",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A1_flat",
+    "dataset": "OBJECT",
+    "summary": {
+      "AP": {
+        "mean": 0.6216460303193905,
+        "std": 0.014171792892271017
+      },
+      "Cov": {
+        "mean": 0.21341056071581793,
+        "std": 0.008590168466770434
+      },
+      "HL": {
+        "mean": 0.055021089298924256,
+        "std": 0.0013722743918008916
+      },
+      "RL": {
+        "mean": 0.1264154964217245,
+        "std": 0.006635417802877586
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation.out",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A1_flat",
+    "dataset": "Corel5K",
+    "summary": {
+      "AP": {
+        "mean": 0.28963956786060796,
+        "std": 0.009050449268779277
+      },
+      "Cov": {
+        "mean": 0.33194093036861483,
+        "std": 0.011265752886653456
+      },
+      "HL": {
+        "mean": 0.013015674425774625,
+        "std": 0.00012235669933697625
+      },
+      "RL": {
+        "mean": 0.15022524446002145,
+        "std": 0.006199456050484698
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation.out",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A1_flat",
+    "dataset": "IAPRTC12",
+    "summary": {
+      "AP": {
+        "mean": 0.22963440391012835,
+        "std": 0.007034956928692527
+      },
+      "Cov": {
+        "mean": 0.41334776494569886,
+        "std": 0.008755875725795977
+      },
+      "HL": {
+        "mean": 0.01737115192584482,
+        "std": 0.00020702064694584478
+      },
+      "RL": {
+        "mean": 0.1622510827936065,
+        "std": 0.004018586062356709
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation.out",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A2_nored",
+    "dataset": "VOC07",
+    "summary": {
+      "AP": {
+        "mean": 0.6457239490524148,
+        "std": 0.012081196120311818
+      },
+      "Cov": {
+        "mean": 0.3380285759437138,
+        "std": 0.008130943322362248
+      },
+      "HL": {
+        "mean": 0.08213072515150266,
+        "std": 0.00347197468959425
+      },
+      "RL": {
+        "mean": 0.17002893330908833,
+        "std": 0.004659647097426663
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation.out",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A2_nored",
+    "dataset": "MIRFlickr",
+    "summary": {
+      "AP": {
+        "mean": 0.7065346075884424,
+        "std": 0.011343129558235633
+      },
+      "Cov": {
+        "mean": 0.49924139851544574,
+        "std": 0.007689538111120613
+      },
+      "HL": {
+        "mean": 0.16931184922715473,
+        "std": 0.005172639408717035
+      },
+      "RL": {
+        "mean": 0.12968305829708016,
+        "std": 0.005132140121623974
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation.out",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A2_nored",
+    "dataset": "SCENE",
+    "summary": {
+      "AP": {
+        "mean": 0.7975460008372771,
+        "std": 0.008647604567591562
+      },
+      "Cov": {
+        "mean": 0.3580096418732782,
+        "std": 0.007503625349032872
+      },
+      "HL": {
+        "mean": 0.09759641873278238,
+        "std": 0.002106394947639715
+      },
+      "RL": {
+        "mean": 0.07694290007912,
+        "std": 0.0034041646313031915
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation.out",
+      "nohup_ablation_early_nored.out",
+      "run_ablation.log",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A2_nored",
+    "dataset": "OBJECT",
+    "summary": {
+      "AP": {
+        "mean": 0.6089519459038245,
+        "std": 0.023760354208990895
+      },
+      "Cov": {
+        "mean": 0.2188726626541973,
+        "std": 0.011629083856244482
+      },
+      "HL": {
+        "mean": 0.05568776361623655,
+        "std": 0.0018326241710273784
+      },
+      "RL": {
+        "mean": 0.13225450241074918,
+        "std": 0.009197456132835628
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation.out",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A2_nored",
+    "dataset": "Corel5K",
+    "summary": {
+      "AP": {
+        "mean": 0.3107124562689171,
+        "std": 0.011231614368307394
+      },
+      "Cov": {
+        "mean": 0.3202481551053915,
+        "std": 0.010986640319630092
+      },
+      "HL": {
+        "mean": 0.012934142130414675,
+        "std": 0.0001626273911639243
+      },
+      "RL": {
+        "mean": 0.143345502289213,
+        "std": 0.005900423190712159
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation.out",
+      "run_ablation.log"
+    ]
+  },
+  {
+    "variant": "A2_nored",
+    "dataset": "IAPRTC12",
+    "summary": {
+      "AP": {
+        "mean": 0.2549047109470569,
+        "std": 0.008488953693642548
+      },
+      "Cov": {
+        "mean": 0.40019131045596346,
+        "std": 0.009226007470471198
+      },
+      "HL": {
+        "mean": 0.017329217885943708,
+        "std": 0.0002479315731931929
+      },
+      "RL": {
+        "mean": 0.15453355598197802,
+        "std": 0.004876258045890795
+      }
+    },
+    "sources": [
+      "ablation_vmrcrs.json",
+      "nohup_ablation.out",
+      "run_ablation.log"
+    ]
+  }
+]
